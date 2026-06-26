@@ -1,0 +1,15 @@
+# Core
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+
+# UI
+streamlit>=1.36
+plotly>=5.22
+
+# Real data (synthetic demo mode works without it)
+yfinance>=0.2.40
+
+# Note: the Hidden Markov Model is implemented from scratch in regime/hmm.py,
+# so there is intentionally no hmmlearn dependency.
